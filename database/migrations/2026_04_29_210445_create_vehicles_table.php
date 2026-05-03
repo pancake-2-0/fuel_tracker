@@ -13,9 +13,9 @@ return new class extends Migration
     {
         Schema::create('vehicles', function (Blueprint $table) {
             $table->id();
-            $table->string('model'); // Esempio: "Golf GTI" o "Ninja 650"
-            $table->string('brand'); // Esempio: "Volkswagen" o "Kawasaki"
-            $table->string('plate')->nullable(); // La targa, la mettiamo opzionale
+            $table->string('model');
+            $table->string('brand');
+            $table->string('plate')->nullable();
             $table->timestamps();
         });
     }
